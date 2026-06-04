@@ -1,0 +1,16 @@
+{
+  "name": "money-printer-aws",
+  "version": "1.0.0",
+  "description": "AWS services for Money Printer",
+  "main": "pm2.config.js",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.107.0",
+    "axios": "^1.16.1",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "form-data": "^4.0.0",
+    "multer": "^1.4.5",
+    "nodemailer": "^8.0.10",
+    "ws": "^8.14.0"
+  }
+}
